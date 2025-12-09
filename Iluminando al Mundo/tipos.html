@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { 
+      background-color: #1e1e1e; 
+      color: white; 
+      font-family: 'Segoe UI', sans-serif; 
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    .imagen-header {
+      position: relative;
+      height: 500px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .imagen-header img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .titulo {
+      font-size: 70px;
+      font-weight: bold;
+      color: #F4E1A1;
+      font-family: "Playfair Display", serif;
+      text-shadow: 3px 3px 10px black;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .titulo img {
+      height: 300px;
+      width: auto;
+    }
+
+    .menu { 
+      background-color: #800000; 
+      border-radius: 50px; 
+      display: inline-flex; 
+      padding: 5px; 
+      margin-top: 30px; 
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu a { 
+      color: white; 
+      text-decoration: none; 
+      padding: 10px 30px; 
+      border-radius: 40px; 
+      transition: 0.3s; 
+      font-size: 18px;
+    }
+
+    .menu a:hover { 
+      background-color: white; 
+      color: #800000; 
+    }
+
+    .zona-inferior {
+      display: flex;
+      gap: 40px;
+      padding: 40px;
+      justify-content: flex-start;
+      text-align: left;
+    }
+
+    .barra {
+      width: 240px;
+      background-color: #800000;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      border-radius: 10px;
+      height: max-content;
+      position: sticky;
+      top: 20px;
+    }
+
+    .barra a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .barra a:hover {
+      background-color: white;
+      color: #800000;
+    }
+
+    .contenido {
+      flex: 1;
+    }
+
+    .titulo-tipos {
+      font-size: 50px;        
+      font-family: Georgia;   
+      font-weight: bold;
+      color: #F4E1A1;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .intro-tipos {
+      font-size: 18px;
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      text-align: justify;
+      line-height: 1.6;
+      color: white;
+    }
+
+    .carousel-item img {
+      object-fit: cover;
+      height: 80vh;
+      width: 100%;
+    }
+
+    .carousel-caption {
+      background-color: rgba(0, 0, 0, 0.5);
+      border-radius: 10px;
+    }
+
+    .subtitulo-carrusel {
+      text-align: center;
+      font-size: 35px;
+      color: #F4E1A1;
+      margin: 40px 0 20px 0;
+      font-family: Georgia;
+    }
+  </style>
+</head>
+
+<body>
+
+  
+  <header class="imagen-header">
+    <img src="luci.jpg" alt="Imagen principal">
+    <div class="titulo">
+      <img src="logo.jpg" alt="Logo">
+      Iluminando el mundo
+    </div>
+  </header>
+
+
+  <div class="menu">
+    <a href="que son.html">Inicio</a>
+    <a href="des.html">Causas de desaparición</a>
+    <a href="ayuda.html">Donaciones</a>
+  </div>
+
+
+  <div class="zona-inferior">
+
+
+    <div class="barra">
+      <a href="que son.html">¿Qué son?</a>
+      <a href="Caracteristicas.html">Características</a>
+      <a href="tipos.html">Tipos de luciérnagas</a>
+      <a href="Viven.html">¿Dónde viven?</a>
+    </div>
+
+  
+    <div class="contenido">
+
+      <h1 class="titulo-tipos">Tipos de luciérnagas</h1>
+
+      <p class="intro-tipos">
+        Las luciérnagas se pueden clasificar principalmente por sus géneros, como Photinus, Photuris y 
+        Pyractomena, que son los más comunes en Norteamérica. A nivel taxonómico más amplio, pertenecen 
+        a la familia Lampyridae e incluyen diversas subfamilias como Lampyrinae, Luciolinae y Photurinae. 
+        Algunas especies notables son la luciérnaga fantasma azul (Phausis reticulata), que brilla sin 
+        parpadear, y las especies del género Photinus, que son muy estudiadas.  
+      </p>
+
+      <h2 class="subtitulo-carrusel">Géneros principales</h2>
+
+      <div id="carrusel1" class="carousel slide carousel-fade mb-5" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carrusel1" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#carrusel1" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#carrusel1" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <img src="Photinus.jpg" class="d-block w-100">
+            <div class="carousel-caption">
+              <h5>Photinus</h5>
+              <p>Una de las familias más comunes de luciérnagas.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="Photuris.jpg" class="d-block w-100">
+            <div class="carousel-caption">
+              <h5>Photuris</h5>
+              <p>Las hembras imitan señales luminosas para atraer a machos de otras especies.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="Pyractomena.jpg" class="d-block w-100">
+            <div class="carousel-caption">
+              <h5>Pyractomena</h5>
+              <p>Conocidas por sus patrones de luz brillantes y variados.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrusel1" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carrusel1" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+
+      <h2 class="subtitulo-carrusel">Subfamilias destacadas</h2>
+
+      <div id="carrusel2" class="carousel slide carousel-fade mb-5" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carrusel2" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#carrusel2" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#carrusel2" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <img src="Lampyrinae.jpg" class="d-block w-100">
+            <div class="carousel-caption">
+              <h5>Lampyrinae</h5>
+              <p>Subfamilia muy variada con especies luminosas en todo el mundo.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="Luciolinae.jpg" class="d-block w-100">
+            <div class="carousel-caption">
+              <h5>Luciolinae</h5>
+              <p>Predominan en Asia y Australia con señales luminosas características.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="Photurinae.jpg" class="d-block w-100">
+            <div class="carousel-caption">
+              <h5>Photurinae</h5>
+              <p>Conocidas por el mimetismo luminoso y la depredación interespecífica.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrusel2" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carrusel2" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+      <h2 class="subtitulo-carrusel">Según su comportamiento lumínico</h2>
+
+      <div id="carrusel3" class="carousel slide carousel-fade mb-5" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carrusel3" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#carrusel3" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#carrusel3" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <img src="Luciernagas parpadeantes.jpg" class="d-block w-100">
+            <div class="carousel-caption">
+              <h5>Luciérnagas parpadeantes</h5>
+              <p>La mayoría de las especies destellan su luz para comunicarse y aparearse.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="Luciérnagas fantasma azul.jpg" class="d-block w-100">
+            <div class="carousel-caption">
+              <h5>Luciérnaga fantasma azul (Phausis reticulata)</h5>
+              <p>No parpadean, sino que emiten un brillo continuo de color azul o verde que puede ser de un tono fantasmal. </p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="Luciérnaga arachnocampa luminosa.jpg" class="d-block w-100">
+            <div class="carousel-caption">
+              <h5>Luciérnaga arachnocampa luminosa</h5>
+              <p>Especie de Nueva Zelanda que ilumina cuevas enteras.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carrusel3" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carrusel3" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+    </div> 
+
+  </div> 
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+<footer style="
+  background: #800000;
+  color: white;
+  padding: 40px 20px;
+  margin-top: 60px;
+  font-family: Arial, sans-serif;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.25);
+">
+
+  <div style="
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    text-align: center;
+  ">
+
+    <div style="flex: 1; min-width: 250px; text-align: center;">
+
+      <p style="margin: 20px auto; font-size: 20px; width: 90%; line-height: 1.5;">
+        <em>Esta página fue creada únicamente con fines educativos.  
+        No tiene propósito comercial y su contenido es para aprendizaje.</em>
+      </p>
+
+      <div style="
+        width: 90%;
+        margin: 15px auto;
+        height: 2px;
+        background: rgba(255,255,255,0.35);
+        border-radius: 5px;
+      "></div>
+
+      <p style="margin: 5px 0 25px 0; font-size: 16px; opacity: 0.95;">
+        <strong>correo:</strong> iluminandoalmundomcmpl5@gmail.com  
+        <br>
+        <strong>tel:</strong> 951-106-8072
+      </p>
+
+      <p style="margin: 25px 0 0 0; font-size: 16px;">
+        <strong>Desarrolladores:</strong>
+      </p>
+
+      <p style="margin: 10px 0 0 0; font-size: 15px; opacity: 0.9;">
+        Maria Aldaz · Camila Castillo · Mitzi Vasquez
+      </p>
+
+    </div>
+
+    <div style="
+      flex: 0 0 200px;
+      text-align: center;
+      margin-top: 30px;
+    ">
+      <img src="logo.jpg" 
+           alt="Logo"
+           style="width: 200px; height: auto; border-radius: 20px;">
+      <p style="margin-top: 10px; font-size: 16px; opacity: 0.9;">Iluminando al mundo</p>
+    </div>
+
+  </div>
+
+</footer>
+</html>

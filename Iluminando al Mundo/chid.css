@@ -1,0 +1,29 @@
+.imagen-header {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.imagen-header img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* La imagen cubre todo */
+    z-index: -1;
+}
+
+.titulo {
+    font-size: 70px;
+    font-weight: bold;
+    color: #F4E1A1;
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    text-shadow: 3px 3px 10px black;
+}

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donaciones</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body { 
+      background-color: #1e1e1e; 
+      color: white; 
+      text-align: center; 
+      font-family: 'Segoe UI', sans-serif; 
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu { 
+      background-color: #800000; 
+      border-radius: 50px; 
+      display: inline-flex; 
+      padding: 5px; 
+      margin-top: 50px; 
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu a { 
+      color: white; 
+      text-decoration: none; 
+      padding: 10px 30px; 
+      border-radius: 40px; 
+      transition: all 0.3s ease; 
+    }
+
+    .menu a:hover { 
+      background-color: white; 
+      color: #800000; 
+    }
+
+    .imagen-header {
+      position: relative;
+      height: 500px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .imagen-header img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;  
+      z-index: -1;
+    }
+
+    .titulo {
+      font-size: 70px;
+      font-weight: bold;
+      color: #F4E1A1;
+      font-family: "Playfair Display", serif;
+      text-shadow: 3px 3px 10px black;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .titulo img {
+      height: 300px;
+      width: auto;
+    }
+
+    .container-box {
+      max-width: 600px;
+      background: #2b2b2b;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      margin-top: 30px;
+      color: white;
+    }
+
+    .donacion-box {
+      background: #3b3b3b;
+      padding: 15px;
+      border-radius: 10px;
+      border: 2px solid #800000;
+      margin-bottom: 20px;
+    }
+
+    .btn-donar {
+      background-color: #800000;
+      color: white;
+      width: 100%;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header class="imagen-header">
+    <img src="luci.jpg" alt="Imagen principal de fondo">
+    <div class="titulo">
+      <img src="logo.jpg" alt="Logo principal">
+      Iluminando el mundo
+    </div>
+  </header>
+
+  <div class="menu">
+    <a href="que son.html" class="active">Inicio</a>
+    <a href="des.html" class="active">Causas de desaparición</a>
+    <a href="ayuda.html" class="active">Donaciones</a>
+  </div>
+
+  <div class="container d-flex justify-content-center">
+    <div class="container-box">
+      <h2 class="text-center">Realiza tu Donación</h2>
+      <p class="text-center">Gracias por ayudar a conservar y proteger a las luciérnagas.</p>
+
+      <div class="donacion-box">
+        <label class="form-label"><strong>Elige la cantidad a donar:</strong></label>
+        <select class="form-select" id="cantidadDonar" required>
+          <option value="" selected>Selecciona una opción</option>
+          <option value="50">$50 MXN</option>
+          <option value="100">$100 MXN</option>
+          <option value="200">$200 MXN</option>
+          <option value="500">$500 MXN</option>
+          <option value="1000">$1000 MXN</option>
+        </select>
+      </div>
+
+
+      <form id="formDonacion" action="mailto:iluminandoalmundomcmpl5@gmail.com" method="POST" enctype="text/plain">
+        <div class="mb-3">
+          <label class="form-label">Nombre completo:</label>
+          <input type="text" class="form-control" id="nombre" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Correo electrónico:</label>
+          <input type="email" class="form-control" id="correo" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Mensaje (opcional):</label>
+          <textarea class="form-control" id="mensaje" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-donar">Enviar Donación</button>
+      </form>
+
+      <p id="msj" class="text-center mt-3" style="font-weight:bold"></p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("formDonacion").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      let nombre = document.getElementById("nombre").value;
+      let correo = document.getElementById("correo").value;
+      let cantidad = document.getElementById("cantidadDonar").value;
+
+      if (cantidad === "") {
+        document.getElementById("msj").innerText = "⚠ Debes seleccionar una cantidad para donar.";
+        document.getElementById("msj").style.color = "red";
+        return;
+      }
+
+      document.getElementById("msj").innerText =
+        "¡Gracias, " + nombre + "! Tu donación de $" + cantidad + " MXN ha sido registrada.";
+      document.getElementById("msj").style.color = "green";
+    });
+  </script>
+
+</body>
+<footer style="
+  background: #800000;
+  color: white;
+  padding: 40px 20px;
+  margin-top: 60px;
+  font-family: Arial, sans-serif;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.25);
+">
+
+  <div style="
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  ">
+
+    <div style="text-align: center; flex: 1; min-width: 250px;">
+
+      <p style="margin: 20px auto; font-size: 20px; width: 90%; line-height: 1.5;">
+        <em>Esta página fue creada únicamente con fines educativos.  
+        No tiene propósito comercial y su contenido es para aprendizaje.</em>
+      </p>
+      <div style="
+        width: 90%;
+        margin: 15px auto;
+        height: 2px;
+        background: rgba(255,255,255,0.35);
+        border-radius: 5px;
+      "></div>
+
+      <p style="margin: 5px 0 25px 0; font-size: 16px; opacity: 0.95;">
+        <strong>correo:</strong> iluminandoalmundomcmpl5@gmail.com  
+        <br>
+        <strong>tel:</strong> 951-106-8072
+      </p>
+
+      <p style="margin: 25px 0 0 0; font-size: 16px;">
+        <strong>Desarrolladores:</strong>
+      </p>
+
+      <p style="margin: 8px 0 0 0; font-size: 15px; opacity: 0.9;">
+        Maria Aldaz · Camila Castillo · Mitzi Vasquez
+      </p>
+
+    </div>
+
+    <div style="
+      flex: 0 0 200px;
+      text-align: center;
+      margin-right: 8%;
+      margin-top: 30px;
+    ">
+      <img src="logo.jpg" 
+           alt="Logo"
+           style="width: 200px; height: auto; border-radius: 20px;">
+      <p style="margin-top: 10px; font-size: 16px; opacity: 0.9;">Iluminando al mundo </p>
+    </div>
+
+  </div>
+
+</footer>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hogar</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+
+  <style>
+    body { 
+      background-color: #1e1e1e; 
+      color: white; 
+      text-align: center; 
+      font-family: 'Segoe UI', sans-serif; 
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu { 
+      background-color: #800000; 
+      border-radius: 50px; 
+      display: inline-flex; 
+      padding: 5px; 
+      margin-top: 50px; 
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu a { 
+      color: white; 
+      text-decoration: none; 
+      padding: 10px 30px; 
+      border-radius: 40px; 
+      transition: all 0.3s ease; 
+    }
+
+    .menu a:hover { 
+      background-color: white; 
+      color: #800000; 
+    }
+
+    .imagen-header {
+      position: relative;
+      height: 500px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .imagen-header img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;  
+      z-index: -1;
+    }
+
+    .titulo {
+      font-size: 70px;
+      font-weight: bold;
+      color: #F4E1A1;
+      font-family: "Playfair Display", serif;
+      text-shadow: 3px 3px 10px black;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .titulo img {
+      height: 300px;
+      width: auto;
+    }
+
+
+    .barra {
+      width: 240px;
+      background-color: #800000;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      border-radius: 10px;
+      height: max-content;
+      position: sticky;
+      top: 20px;
+    }
+
+    .barra a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .barra a:hover {
+      background-color: white;
+      color: #800000;
+    }
+
+
+    .zona-inferior {
+      display: flex;
+      justify-content: flex-start;
+      gap: 40px;
+      padding: 40px;
+      text-align: left;
+    }
+
+    .contenido {
+      flex: 1;
+    }
+
+    h1{
+      margin-right: 15%;
+      font-family: Courier New;
+      color: azure;
+    }
+    p{
+      margin-right: 20%;
+      text-align: center;
+      text-align: justify;
+      font-size: large;
+    }
+    li{
+      margin-right: 20%;
+      text-align: justify;
+      font-size: larger;
+    }
+  </style>
+</head>
+
+<body style="display: flex; flex-direction: column; min-height: 100vh;">
+
+  <header class="imagen-header">
+    <img src="luci.jpg" alt="Imagen principal">
+    
+    <div class="titulo">
+      <img src="logo.jpg" alt="Logo">
+      Iluminando el mundo
+    </div>
+  </header>
+
+
+  <div class="menu">
+    <a href="que son.html" class="active">Inicio</a>
+    <a href="des.html" class="active">Causas de desaparición</a>
+    <a href="ayuda.html" class="active">Donaciones</a>
+
+  </div>
+
+  <div class="zona-inferior">
+
+    <div class="barra">
+      <a href="#peligro">¿Por qué las luciérnagas están en peligro de extinción? Esto dice la ciencia</a>
+      <a href="#cambio">Cómo el cambio climático afecta la supervivencia de las luciérnagas</a>
+      <a href="#cuantas">¿Cuántas luciérnagas quedan en el mundo?</a>
+      <a href="#que paso">¿Qué pasó con las luciérnagas en México?</a>
+    
+    </div>
+
+    <div class="contenido" class="ay">
+      <h1 id="peligro">¿Por qué las luciérnagas están en peligro de extinción? Esto dice la ciencia</h1>
+      <p>Las luciérnagas son insectos del orden de los coleópteros, el mismo que incluye a los escarabajos, 
+       cuyas larvas y adultos  — en muchos casos — emiten luz. Esta luminiscencia 
+        es resultado de un proceso biológico que les permite comunicarse y atraer pareja durante su ciclo reproductivo.</p>
+      <img src="erna.jpg" alt="imagen luciernaga" sizes="150" srcset="erna.jpg 2000w" class="centro">
+      <br>
+      <br>
+      <p>Sin embargo, la belleza natural de estos insectos está en riesgo debido a la acción humana, 
+        que altera gravemente los ecosistemas donde ellas viven y se reproducen. </p>
+      <p>Numerosos estudios, como el recientemente realizado por la Universidad Autónoma de Nuevo León,
+       coinciden en que las tres amenazas por las que las luciérnagas están en peligro de extinción son:</p>
+       <ul>
+        <li>La <b>pérdida de hábitat</b>: la deforestación y el desarrollo turístico mal planeado destruyen los bosques
+          , humedales y áreas rurales</li>
+        <li>La<b> contaminación lumínica</b>: las luces artificiales interfieren con su capacidad de comunicarse a través de destellos.</li>
+        <li>El uso de<b> plaguicidas</b>: eliminan indiscriminadamente insectos, incluidas las luciérnagas</li>
+       </ul>
+       <h1 id="cambio">Cómo el cambio climático afecta la supervivencia de las luciérnagas</h1>
+       <p>Las amenazas que enfrentan las luciérnagas no son exclusivas de una región, se replican a nivel mundial y se agravan con el cambio climático,
+         que altera sus hábitats y patrones de humedad esenciales para su supervivencia. 
+        </p>
+        <p>El cambio climático provoca sequías prolongadas, temperaturas extremas y cambios en los niveles de agua, factores que afectan su reproducción,
+         reducen su alimento disponible y alteran sus ciclos de vida naturales.
+        </p>
+        <p>Además, las luciérnagas dependen de ambientes húmedos durante sus etapas larvarias y para encontrar presas. La falta de humedad puede secar sus refugios,
+           deshidratar a las larvas, y acortar su esperanza de vida.
+        </p>
+        <p>Todos estos factores modifican la vegetación y contribuyen a la deforestación, y por ende, la pérdida del hábitat de las luciérnagas,
+           lo que reditúa en la disminución acelerada de sus poblaciones en diversas regiones del planeta.
+        </p>
+        <h1 id="cuantas">¿Cuántas luciérnagas quedan en el mundo?</h1>
+        <p>Ante este panorama, es inminente el riesgo que enfrentan las luciérnagas para sobrevivir en ciertas regiones del mundo, pues estas amenazas afectan sus procesos biológicos, 
+          poniendo en riesgo su supervivencia a corto y largo plazo.
+        </p>
+        <p>A ciencia cierta, no existe una cifra exacta de cuántas luciérnagas quedan en el mundo, ya que su distribución es muy amplia y hay cientos de especies con poblaciones variables,
+           muchas de ellas poco estudiadas. Sin embargo, es urgente tomar acciones para evitar que la disminución se acreciente. 
+        </p>
+        <h1 id="que paso">¿Qué pasó con las luciérnagas en México?</h1>
+        <p>Una investigación de la UNAM liderada por Santiago Zaragoza Caballero, especialista del Instituto de Biología, concluyó que México es el segundo país en el mundo con más variedad de
+           luciérnagas e incluso en los últimos años se han descubierto 101 nuevas especies.
+        </p>
+        <img src="iern.jpg" alt="imagen luciernaga" sizes="150" srcset="iern.jpg 2000w" class="centro">
+        <br>
+        <br>
+        <p>De acuerdo con los investigadores, el total de variedades de luciérnagas en México asciende a 301, las cuales se ubican en tres zonas del país: la región centro con 37 especies en 6 estados;
+           la norte-occidente 48 en cinco entidades; y la golfo-caribe con 16 tipos de luciérnagas.
+        </p>
+        <p>Los hallazgos resaltan la necesidad urgente de conservar los ecosistemas en los que habitan, pues las luciérnagas cumplen funciones ecológicas importantes, como controlar plagas y servir como
+           bioindicadores de salud ambiental en los ecosistemas. 
+        </p>
+        <p>La conservación de las luciérnagas es urgente. Su brillo podría apagarse, si no actuamos a tiempo, es urgente evitar la deforestación, el uso de plaguicidas y limitar la iluminación nocturna para evitar su extinción.</p>
+        <p>¡No dejes que se apague su luz! El cambio climático está apagando a las luciérnagas. Súmate a la lucha climática y ayúdanos a protegerlas. </p>
+        
+    </div>
+<br>
+</body>
+
+<footer style="
+  background: #800000;
+  color: white;
+  padding: 40px 20px;
+  margin-top: 60px;
+  font-family: Arial, sans-serif;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.25);
+">
+
+  <div style="
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    text-align: center;
+  ">
+
+    <div style="flex: 1; min-width: 250px; text-align: center;">
+
+      <p style="margin: 20px auto; font-size: 20px; width: 90%; line-height: 1.5;">
+        <em>Esta página fue creada únicamente con fines educativos.  
+        No tiene propósito comercial y su contenido es para aprendizaje.</em>
+      </p>
+
+      <div style="
+        width: 90%;
+        margin: 15px auto;
+        height: 2px;
+        background: rgba(255,255,255,0.35);
+        border-radius: 5px;
+      "></div>
+
+      <p style="margin: 5px 0 25px 0; font-size: 16px; opacity: 0.95;">
+        <strong>correo:</strong> iluminandoalmundomcmpl5@gmail.com  
+        <br>
+        <strong>tel:</strong> 951-106-8072
+      </p>
+
+      <p style="margin: 25px 0 0 0; font-size: 16px;">
+        <strong>Desarrolladores:</strong>
+      </p>
+
+      <p style="margin: 10px 0 0 0; font-size: 15px; opacity: 0.9;">
+        Maria Aldaz · Camila Castillo · Mitzi Vasquez
+      </p>
+
+    </div>
+
+    <div style="
+      flex: 0 0 200px;
+      text-align: center;
+      margin-top: 30px;
+    ">
+      <img src="logo.jpg" 
+           alt="Logo"
+           style="width: 200px; height: auto; border-radius: 20px;">
+      <p style="margin-top: 10px; font-size: 16px; opacity: 0.9;">Iluminando al mundo</p>
+    </div>
+
+  </div>
+
+</footer>
+</html>
